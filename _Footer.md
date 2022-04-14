@@ -1,0 +1,1 @@
+Hello! and welcome this is a test for a AI software I made and I'm just playing around with it nothing will probably come from this but I think I will be cool to have YK?
